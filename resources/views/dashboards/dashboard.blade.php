@@ -77,7 +77,7 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> turbidity sensor</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 10</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 10 <-> 11.2</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
                                 class="badge bg-success">passed</span></li>
                     </ul>
@@ -93,7 +93,7 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> tds sensor</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 240</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 4.5 <-> 5.6</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
                                 class="badge bg-success">passed</span></li>
                     </ul>
