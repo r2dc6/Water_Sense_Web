@@ -9,13 +9,13 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> Paper Strip</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 7.5</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 6.9 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong>
-                            <span class="badge bg-success">passed</span>
+                            <span class="badge bg-success">PASSED</span>
                         </li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -27,12 +27,12 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> Paper Strip</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 5 mg/L</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 0.01 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -44,12 +44,12 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> Paper Strip</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 0 mg/L</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 9.98 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -61,12 +61,12 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> Paper Strip</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 0.5 mg/L</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 0.04 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -77,12 +77,12 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> turbidity sensor</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 10 <-> 11.2</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 0 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -93,12 +93,12 @@
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> tds sensor</li>
-                        <li class="list-group-item"><strong>Reading:</strong> 4.5 <-> 5.6</li>
+                        <li class="list-group-item"><strong>Reading:</strong> 8 mg/L</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
@@ -106,25 +106,65 @@
                 <div class="card">
                     <div class="card-body text-center">
                         <h5 class="card-title">Coliform</h5>
-                        <svg class="bd-placeholder-img" width="100%" height="160"
-                            xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Image"
-                            preserveAspectRatio="xMidYMid slice" focusable="false">
-                            <title>Placeholder</title>
-                            <rect width="100%" height="100%" fill="#868e96"></rect><text x="50%" y="50%"
-                                fill="#dee2e6" dy=".3em">Image</text>
-                        </svg>
                     </div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item"><strong>Test type:</strong> varify e. coli Test</li>
-                        <li class="list-group-item"><strong>Reading:</strong> Yellow</li>
+                        <li class="list-group-item"><strong>Reading:</strong> Negative</li>
                         <li class="list-group-item"><strong>Result:</strong> <span
-                                class="badge bg-success">passed</span></li>
+                                class="badge bg-success">PASSED</span></li>
                     </ul>
                     <div class="card-body">
-                        <a href="#" class="card-link">more details...</a>
+                        <a href="#" class="card-link more-details">more details...</a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+    <!-- Modal Body -->
+    <div
+        class="modal fade"
+        id="more_details_modal"
+        tabindex="-1"
+        data-bs-backdrop="static"
+        data-bs-keyboard="true"
+        
+        role="dialog"
+        aria-labelledby="more_details_modal_title"
+        aria-hidden="true"
+    >
+        <div
+            class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg"
+            role="document"
+        >
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="more_details_modal_title">
+                        More Details
+                    </h5>
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                    ></button>
+                </div>
+                <div class="modal-body">Body</div>
+                <div class="modal-footer">
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal"
+                    >
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).on('click', '.more-details', function () {
+            $('#more_details_modal').modal('show');
+        });
+    </script>
 </x-app-layout>
