@@ -29,6 +29,7 @@ Route::get('/storage', function () {
 
 //UI Pages Routs
 Route::get('/', [HomeController::class, 'index'])->name('dashboard');
+Route::get('/history', [HomeController::class, 'history'])->name('history');
 
 // Admin Pages
 Route::group(['middleware' => 'auth'], function () {

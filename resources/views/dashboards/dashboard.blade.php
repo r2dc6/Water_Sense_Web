@@ -1,5 +1,12 @@
 <x-app-layout :assets="$assets ?? []">
     <div class="container mt-5 pt-5">
+        <div class="container-fluid d-flex justify-content-center mt-5 mb-5 pb-5">
+            <button class="btn btn-success"
+                onclick="$('#save_modal').modal('show');"    
+            >
+                Save Results
+            </button>
+        </div>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
             <div class="col">
                 <div class="card">
@@ -120,7 +127,7 @@
             </div>
         </div>
     </div>
-    <!-- Modal Body -->
+    <!-- Modal for more details -->
     <div
         class="modal fade"
         id="more_details_modal"
@@ -161,10 +168,69 @@
             </div>
         </div>
     </div>
+    <!-- Modal for save records -->
+    <div
+        class="modal fade"
+        id="save_modal"
+        tabindex="-1"
+        data-bs-backdrop="static"
+        data-bs-keyboard="true"
+        
+        role="dialog"
+        aria-labelledby="save_modal"
+        aria-hidden="true"
+    >
+        <div
+            class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg"
+            role="document"
+        >
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="save_modal_title">
+                        Save to history
+                    </h5>
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                    ></button>
+                </div>
+                <div class="modal-body">Body</div>
+                <div class="modal-footer">
+                    <button 
+                        type="button"
+                        class="btn btn-success"
+                        onclick="save()"
+                    >
+                        Save
+                    </button>
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal"
+                    >
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script>
         $(document).on('click', '.more-details', function () {
             $('#more_details_modal').modal('show');
         });
+        function save() {
+            Swal.fire({
+                icon: "question",
+                title: "Are you sure?",
+                showDenyButton: true,
+                confirmButtonText: "Save",
+                denyButtonText: `Don't save`,
+                text: "By clicking save, you agree to save any information provided and be displayed to the public",
+                footer: '<a href="#">Privacy Policy</a>',
+            });
+        }
     </script>
 </x-app-layout>

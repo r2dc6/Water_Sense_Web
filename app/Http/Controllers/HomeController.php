@@ -14,6 +14,10 @@ class HomeController extends Controller
         $assets = ['chart', 'animation'];
         return view('dashboards.dashboard', compact('assets'));
     }
+    public function history(Request $request) {
+        $assets = ['chart', 'animation', 'datatable'];
+        return view('dashboards.history', compact('assets'));
+    }
 
     /*
      * Menu Style Routs

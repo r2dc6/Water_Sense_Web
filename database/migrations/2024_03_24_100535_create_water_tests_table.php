@@ -13,15 +13,15 @@ return new class extends Migration
     {
         Schema::create('water_tests', function (Blueprint $table) {
             $table->id();
-            // $table->string('title')->nullable();
-            // $table->string('location')->nullable();
-            // $table->string('pH');
-            // $table->string('lead');
-            // $table->string('nitrate');
-            // $table->string('chlorine');
-            // $table->string('turbidity');
-            // $table->string('tds');
-            // $table->string('coliform');
+            $table->string('title');
+            $table->string('location');
+            $table->string('pH');
+            $table->string('lead');
+            $table->string('nitrate');
+            $table->string('chlorine');
+            $table->string('turbidity');
+            $table->string('tds');
+            $table->string('coliform');
             $table->timestamps();
         });
     }
