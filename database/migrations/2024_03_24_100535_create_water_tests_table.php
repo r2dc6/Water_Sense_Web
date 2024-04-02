@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->string('location');
+            $table->string('purpose');
             $table->string('pH');
             $table->string('lead');
             $table->string('nitrate');
